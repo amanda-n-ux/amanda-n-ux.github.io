@@ -61,6 +61,7 @@
     <div>
       <h1>Agents as a Managed System</h1>
       <p class="sub">Admins coordinated remediation across disconnected consoles, with no consistent way to introduce, permission, or govern agents at scale. The answer was one shared management layer &mdash; identity, permissions, lifecycle &mdash; that every agent plugs into, not a bespoke settings screen built one agent at a time.</p>
+      <p class="product-note">Intune is Microsoft&rsquo;s tool for IT admins to manage and secure company devices.</p>
     </div>
     <div class="cs-rail">
       <div class="label">Agents in Intune</div>
@@ -74,7 +75,7 @@
   <div class="label">At a glance</div>
   <dl class="cells">
     <div><dt>Role</dt><dd>Experience Strategy &amp; Interaction Design</dd></div>
-    <div><dt>Scope</dt><dd>Multiple shipped agents</dd></div>
+    <div><dt>Scope</dt><dd>Multiple shipped agents &middot; 2024&ndash;2026</dd></div>
     <div><dt>Outcome</dt><dd>A shared framework that let multiple Intune agents ship together, on schedule for Ignite &mdash; not a one-off pattern built per agent</dd></div>
     <div><dt>Beyond my screens</dt><dd>Drove three new components into Microsoft Security&rsquo;s shared design system, and built the AI in Intune pattern library other Intune teams build agents on</dd></div>
   </dl>
@@ -375,7 +376,7 @@
 <div class="phase phase--warm">
   <div class="label">06 &mdash; Beyond this feature</div>
   <div>
-    <p>The patterns built for this framework didn&rsquo;t stay contained to those agents, or even to Intune. Intune was one of four security products — alongside Entra, Defender, and Purview — building on a shared, Fluent-based design system for Microsoft Security to define a common agent system across the portfolio. Purview and Defender lean toward investigation; Intune and Entra lean toward action, and Intune in particular deals in scale, bulk device and policy operations that needed more variation than the other three products asked for — while still staying in sync with the shared system instead of forking away from it. Staying in sync meant showing up for it: weekly syncs with designers across the other three products kept the framework moving together instead of drifting apart product by product, and I drove the addition of three new components into that shared system so other products could build scalable, reusable agent experiences too, not just Intune.</p>
+    <p>The patterns built for this framework didn&rsquo;t stay contained to those agents, or even to Intune. Intune was one of four security products — alongside Entra (identity and access management), Defender (security and threat protection), and Purview (data security and governance) — building on a shared, Fluent-based design system for Microsoft Security to define a common agent system across the portfolio. Purview and Defender lean toward investigation; Intune and Entra lean toward action, and Intune in particular deals in scale, bulk device and policy operations that needed more variation than the other three products asked for — while still staying in sync with the shared system instead of forking away from it. Staying in sync meant showing up for it: weekly syncs with designers across the other three products kept the framework moving together instead of drifting apart product by product, and I drove the addition of three new components into that shared system so other products could build scalable, reusable agent experiences too, not just Intune.</p>
     <p>I built the AI in Intune pattern library for agents — extending that same Fluent-based, cross-product design system with Intune-specific patterns, aligning tokens, components, and interaction models while addressing agent-specific needs the shared system didn&rsquo;t yet cover. It turned the reusable components from this framework into documented, adoptable patterns other Intune teams could build agents on, rather than leaving each team to reinvent them. Beyond those agents themselves, I contributed to cross-product working groups defining shared patterns for agent memory and context, natural-language instruction, agentic identity, and how agents surface suggestions — the underlying primitives every agent in the framework draws from, built and reviewed against Microsoft&rsquo;s Responsible AI standards throughout.</p>
   </div>
 </div>
@@ -414,7 +415,6 @@
   <div class="wrap">
     <div>Amanda Neves &middot; Principal Product Designer</div>
     <div class="note">
-      This portfolio describes my role, process, and design decisions in my own words.
       The diagrams throughout are my own — directed by me, not reproductions of shipped UI.
       Where a screen depicts a real shipped experience, it&rsquo;s either a redacted recreation (noted in its
       caption) or a Microsoft-published, public screenshot (attributed) — never confidential or unreleased

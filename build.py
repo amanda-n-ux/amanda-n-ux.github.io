@@ -40,7 +40,12 @@ def render_nav(active):
 
 def render_footer(extra):
     tpl = (PARTIALS / "footer.html").read_text(encoding="utf-8")
-    return tpl.replace("{{footer_extra}}", FOOTER_EXTRA if extra else "").rstrip("\n")
+    note = (
+        '\n    <div class="note">' + FOOTER_EXTRA + "\n    </div>"
+        if extra
+        else ""
+    )
+    return tpl.replace("{{footer_extra}}", note).rstrip("\n")
 
 
 COMMENT_RE = re.compile(r"<!--.*?-->", re.DOTALL)

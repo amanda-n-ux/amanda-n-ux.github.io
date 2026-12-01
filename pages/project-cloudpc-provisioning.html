@@ -52,6 +52,7 @@
     <div>
       <h1>Provisioning Cloud PCs at Scale</h1>
       <p class="sub">Windows 365 made the Cloud PC a first-class Intune device, managed side by side with physical hardware &mdash; which meant inventing both a new state model and a way to provision by the thousand, not one at a time.</p>
+      <p class="product-note">Intune is Microsoft&rsquo;s tool for IT admins to manage and secure company devices.</p>
     </div>
     <div class="cs-rail">
       <div class="label">Windows 365 / Cloud PC</div>
@@ -82,7 +83,7 @@
 <div class="phase">
   <div class="label">02 &mdash; What I learned first</div>
   <div>
-    <p>The first real finding was that a Windows 365 license is a per-user construct, the same as any other Microsoft 365 license &mdash; but provisioning couldn&rsquo;t be a per-user operation if it needed to scale. The pattern that emerged was translating that individual license into a group-level operation: a policy targets a Microsoft Entra group, not a person, and Cloud PCs get created automatically for whoever is a licensed member. Scale stopped meaning &ldquo;an admin repeats this workflow a thousand times&rdquo; and started meaning &ldquo;the system reacts to group membership.&rdquo;</p>
+    <p>The first real finding was that a Windows 365 license is a per-user construct, the same as any other Microsoft 365 license &mdash; but provisioning couldn&rsquo;t be a per-user operation if it needed to scale. The pattern that emerged was translating that individual license into a group-level operation: a policy targets a Microsoft Entra group (an identity group admins use to manage users and access), not a person, and Cloud PCs get created automatically for whoever is a licensed member. Scale stopped meaning &ldquo;an admin repeats this workflow a thousand times&rdquo; and started meaning &ldquo;the system reacts to group membership.&rdquo;</p>
     <p>The second finding was that state needed its own vocabulary. A Cloud PC that&rsquo;s mid-creation, one that provisioned with a warning, one sitting in a grace period after its user left the group &mdash; none of that mapped onto how Intune already talked about physical devices. I had to help define not just the screens, but the state model itself: what admins actually needed to know and act on at each stage of a Cloud PC&rsquo;s life, working closely with engineering to get there.</p>
   </div>
 </div>
